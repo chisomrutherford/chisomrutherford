@@ -8,15 +8,15 @@ I design environments for decisions under scarcity. In the clinical one, an agen
 
 ### Evals
 
-**LLM labelling, validated against clinicians**
+**LLM labelling, validated against clinicians**<br>
 A pipeline that segments and classifies more than 30,000 real queries from doctors. Five clinicians labelled the validation set without seeing the model's answers. The pass mark was fixed before anyone started. Analysis uses chance-corrected agreement and cluster bootstrap intervals.
 
-**LLM judge for production answers**
+**LLM judge for production answers**<br>
 Scores live answers on faithfulness, clinical accuracy, safety, completeness and citation integrity. Answers that users flagged are checked first. Clinician reviews are stored separately, so the judge never overwrites a human.
 
 ### LLM systems
 
-**[Housejob.ng](https://housejob.ng)**
+**[Housejob.ng](https://housejob.ng)**<br>
 Clinical decision support for doctors in Nigeria. More than 1,600 doctors and 40,000 queries. I designed and built the backend.
 
 - Retrieval starts while the query planner is still streaming, which cuts the wait for an answer.
